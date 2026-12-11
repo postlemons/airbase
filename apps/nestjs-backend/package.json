@@ -110,7 +110,7 @@
     "eslint-config-next": "15.5.9",
     "fork-ts-checker-webpack-plugin": "9.1.0",
     "get-tsconfig": "4.7.3",
-    "glob": "10.5.0",
+    "glob": "14.0.6",
     "istanbul-merge": "2.0.0",
     "npm-run-all2": "6.1.2",
     "nyc": "15.1.0",

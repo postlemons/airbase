@@ -1,0 +1,1 @@
+apps/nextjs-app/next-i18next.config.js

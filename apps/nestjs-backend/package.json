@@ -231,7 +231,7 @@
     "handlebars": "4.7.10",
     "heic-decode": "2.1.0",
     "helmet": "7.1.0",
-    "http-proxy-middleware": "3.0.3",
+    "http-proxy-middleware": "3.0.11",
     "ioredis": "5.9.1",
     "ioredis-mock": "8.13.1",
     "is-port-reachable": "4.0.0",

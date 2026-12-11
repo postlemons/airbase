@@ -20,7 +20,7 @@
     "@teable/openapi": "workspace:^",
     "@teable/sdk": "workspace:^",
     "@teable/ui-lib": "workspace:^",
-    "i18next": "23.10.1",
+    "i18next": "26.3.4",
     "i18next-resources-to-backend": "1.2.1",
     "lodash-es": "4.17.21",
     "lucide-react": "0.363.0",

@@ -291,7 +291,7 @@
     "through2": "4.0.2",
     "transliteration": "2.3.5",
     "ts-pattern": "5.0.8",
-    "unzipper": "0.12.3",
+    "unzipper": "0.12.4",
     "ws": "8.18.3",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "zod": "4.1.8",
